@@ -6,36 +6,91 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy | Cider Maker’s Companion</title>
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
   background: #17271e;
   color: #f5efd9;
   font-family: Arial, sans-serif;
-  line-height: 1.7;
+  line-height: 1.8;
   margin: 0;
-  padding: 24px;
+  padding: 24px 16px;
+  text-align: center;
 }
+
 main {
+  width: 100%;
   max-width: 850px;
-  margin: auto;
+  margin: 0 auto;
   background: #22372a;
-  padding: 28px;
+  padding: 40px 28px;
   border: 1px solid #78947c;
-  border-radius: 16px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
 }
-h1, h2 {
-  color: #e8d8a4;
-}
+
 h1 {
   font-family: Georgia, serif;
+  font-size: clamp(28px, 5vw, 42px);
+  color: #e8d8a4;
+  line-height: 1.2;
+  margin: 10px auto 20px;
 }
+
+h2 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  color: #e8d8a4;
+  margin: 36px auto 16px;
+}
+
+p {
+  max-width: 680px;
+  margin: 16px auto;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+}
+
+li {
+  padding: 5px 0;
+}
+
+li::before {
+  content: "• ";
+  color: #b6dca5;
+}
+
 a {
   color: #b6dca5;
   overflow-wrap: anywhere;
 }
+
 footer {
-  margin-top: 32px;
+  margin-top: 40px;
   border-top: 1px solid #78947c;
-  padding-top: 16px;
+  padding-top: 20px;
+  color: #b6c5b5;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 26px 18px;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+
+  body {
+    font-size: 15px;
+  }
 }
 </style>
 </head>
